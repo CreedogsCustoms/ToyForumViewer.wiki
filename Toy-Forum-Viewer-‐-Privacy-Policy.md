@@ -5,7 +5,7 @@ Last updated: July 09, 2025
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
-We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the [Free Privacy Policy Generator](https://www.freeprivacypolicy.com/free-privacy-policy-generator/).
+We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. 
 
 Interpretation and Definitions
 Interpretation
@@ -172,6 +172,6 @@ We will let You know via email and/or a prominent notice on Our Service, prior t
 You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
 
 Contact Us
-If you have any questions about this Privacy Policy, You can contact us:
+If you have any questions about this Privacy Policy, You can contact us: creedogscustoms@gmail.com
 
-By visiting this page on our website: https://github.com/CreedogsCustoms/ToyForumViewer/wiki/Toy-Forum-Viewer-Privacy-Policy
+By visiting this page on our website: https://github.com/CreedogsCustoms/ToyForumViewer/wiki/Toy-Forum-Viewer-%E2%80%90-Privacy-Policy
