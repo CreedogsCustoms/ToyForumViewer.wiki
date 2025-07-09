@@ -21,7 +21,9 @@ You have several ways to filter your results:
 
 * **By User**: Use a convenient dropdown list of all users who posted images. The number of images and videos they've posted is shown next to their name.
 
-* **By Page Range**: Filter by the first 5 pages, last 5 pages, or specific post date ranges.
+* **By Page Range**: Filter by the first 5 pages, last 5 pages.
+
+* **By Post Date**: Filter by specific post date ranges.
 
 * **By Media Type**: Choose to display only images, only videos, or both. The extension displays all images within posts, including uploaded images, thumbnails, attachments, and external images. User avatars and signature images are ignored.
 
