@@ -6,7 +6,7 @@ This browser extension streamlines your forum browsing experience by automatical
 First, install the extension from the Chrome Web Store.
 
 ## Searching and Viewing
-Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and continue Browse other posts; the search will run in the background until complete.
+Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and return to the original browser to view other posts; the search will run in the background until complete.
 
 ## Controlling the Search
 You can pause the search at any time and resume it by clicking the resume button. If you close the browser tab, the search will automatically continue the next time you activate the extension for that specific thread.
