@@ -2,9 +2,9 @@ Welcome to the Unofficial TFW2005 Thread Images Viewer! This browser extension s
 
 You can install the extension from the Chrome Web Store:
 
-Once loaded, visit any TFW2005.com forum thread, and active the exension.
+Once loaded, visit any TFW2005.com forum thread, and active the extension.
 
-A new web browser tab will open, and begin searching the thread for images and videos.  While it is searching, you can start searching and viewing images right away.
+A new web browser tab will open, and begin searching the thread for images and videos.  While it is searching, you can start searching and viewing images right away.  For a large thread, you can leave the tab open and go back to reading posts while it continues running until completion.
 
 You can pause the search at any time.  To resume searching, just click the resume button.  If you can also just close the browser tab, and the searching will continue the next time you active the extension for the selected thread.
 
@@ -14,7 +14,7 @@ You can filter the image results by the user, with a convenient drop down list o
 
 In addition, you can filter by first 5 pages or last 5 pages, or by specific post date ranges.
 
-You can also filter by media type, choose to show images only, videos only, or both.  All images within the posts will be displayed, regardless if they are normal uploaded images, thumbnails, attachments, or even external images!  User avattars and images in signatures will be ignored.
+You can also filter by media type, choose to show images only, videos only, or both.  All images within the posts will be displayed, regardless if they are normal uploaded images, thumbnails, attachments, or even external images!  User avatars and images in signatures will be ignored.
 
 You can also sort by newest first, or oldest first.  The application saves your last used search criteria for each individual thread.  When you load the thread, the criteria will be automatically reapplied, so you can always just show the latest 5 pages if you want, without having to select it each time.  The clear button will set the filters back to the defaults. 
 
