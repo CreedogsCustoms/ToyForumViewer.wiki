@@ -17,14 +17,14 @@ The indexer now saves all results locally. This means you only need to run a lar
 ## Filtering Options
 You have several ways to filter your results:
 
-* By User: Use a convenient dropdown list of all users who posted images. The number of images and videos they've posted is shown next to their name.
+* **By User**: Use a convenient dropdown list of all users who posted images. The number of images and videos they've posted is shown next to their name.
 
-* By Page Range: Filter by the first 5 pages, last 5 pages, or specific post date ranges.
+* **By Page Range**: Filter by the first 5 pages, last 5 pages, or specific post date ranges.
 
-* By Media Type: Choose to display only images, only videos, or both. The extension displays all images within posts, including uploaded images, thumbnails, attachments, and external images. User avatars and signature images are ignored.
+* **By Media Type**: Choose to display only images, only videos, or both. The extension displays all images within posts, including uploaded images, thumbnails, attachments, and external images. User avatars and signature images are ignored.
 
 ## Sorting and Saved Criteria
-You can sort results by newest first or oldest first. The application saves your last-used search criteria for each individual thread. When you load a thread, your previous filters and sorting preferences will be automatically applied. You can always revert to default settings by clicking the clear button.
+You can sort results by **newest first** or **oldest first**. The application saves your last-used search criteria for each individual thread. When you load a thread, your previous filters and sorting preferences will be automatically applied. You can always revert to default settings by clicking the **clear button**.  By default, the system uses **oldest first** so that the screen isn't constantly loading in new images when you are initially searching a thread. Once it has completed indexing, you can change the thread to **newest first** which will stick until you clear the results.
 
 ## Managing Threads
 Conveniently switch between threads you've previously indexed without needing to reload the TFW2005.com website or navigate to specific threads. This allows for quick access to your favorite image threads. If you no longer need a thread in your list, you can delete it and its content. If you encounter issues with a particularly large thread, you can easily reindex it from scratch.
