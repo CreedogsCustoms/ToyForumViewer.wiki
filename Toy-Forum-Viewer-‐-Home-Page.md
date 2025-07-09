@@ -2,6 +2,8 @@
 
 This browser extension streamlines your forum browsing experience by automatically scanning threads to locate images and videos, then presenting them in an intuitive interface designed for effortless filtering, sorting, and viewing.
 
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/big%20thread.png)
+
 ## How to Use the TFW2005 Image and Video Extension
 First, install the extension from the Chrome Web Store.
 
