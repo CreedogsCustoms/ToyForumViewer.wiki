@@ -1,25 +1,33 @@
-Welcome to the Unofficial TFW2005 Thread Images Viewer! This browser extension streamlines your forum browsing experience by automatically scanning threads to locate images and videos, then presenting them in an intuitive interface designed for effortless filtering, sorting, and viewing.
+# Welcome to the Unofficial TFW2005 Thread Images Viewer! 
 
-You can install the extension from the Chrome Web Store:
+This browser extension streamlines your forum browsing experience by automatically scanning threads to locate images and videos, then presenting them in an intuitive interface designed for effortless filtering, sorting, and viewing.
 
-Once loaded, visit any TFW2005.com forum thread, and active the extension.
+## How to Use the TFW2005 Image and Video Extension
+First, install the extension from the Chrome Web Store.
 
-A new web browser tab will open, and begin searching the thread for images and videos.  While it is searching, you can start searching and viewing images right away.  For a large thread, you can leave the tab open and go back to reading posts while it continues running until completion.
+## Searching and Viewing
+Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and continue Browse other posts; the search will run in the background until complete.
 
-You can pause the search at any time.  To resume searching, just click the resume button.  If you can also just close the browser tab, and the searching will continue the next time you active the extension for the selected thread.
+## Controlling the Search
+You can pause the search at any time and resume it by clicking the resume button. If you close the browser tab, the search will automatically continue the next time you activate the extension for that specific thread.
 
-The indexer now saves the results locally, so you can run a very large search just one time (500+ pages), and then filter and search the results as often as you want, without having to re-index from scratch.  When you view the thread images at a later time, the background indexer will always scan any new pages that are added.  It will also rescan the first page, the previous last page, in case in changes were made, or any new images were added. 
+## Local Storage and Re-indexing
+The indexer now saves all results locally. This means you only need to run a large search (e.g., 500+ pages) once. You can then filter and search the results as often as you want without re-indexing. When you revisit a thread's images later, the background indexer will automatically scan for any new pages and also re-scan the first and last pages for updates or new images.
 
-You can filter the image results by the user, with a convenient drop down list of all users who posted images.  It also shows the number of images + videos that have posted next to their name.
+## Filtering Options
+You have several ways to filter your results:
 
-In addition, you can filter by first 5 pages or last 5 pages, or by specific post date ranges.
+* By User: Use a convenient dropdown list of all users who posted images. The number of images and videos they've posted is shown next to their name.
 
-You can also filter by media type, choose to show images only, videos only, or both.  All images within the posts will be displayed, regardless if they are normal uploaded images, thumbnails, attachments, or even external images!  User avatars and images in signatures will be ignored.
+* By Page Range: Filter by the first 5 pages, last 5 pages, or specific post date ranges.
 
-You can also sort by newest first, or oldest first.  The application saves your last used search criteria for each individual thread.  When you load the thread, the criteria will be automatically reapplied, so you can always just show the latest 5 pages if you want, without having to select it each time.  The clear button will set the filters back to the defaults. 
+* By Media Type: Choose to display only images, only videos, or both. The extension displays all images within posts, including uploaded images, thumbnails, attachments, and external images. User avatars and signature images are ignored.
 
-You can also conveniently switch between threads that you have previously indexed, without having to reload the tfw2005.com website, or navigating to specific threads.   That way you can check on your favorite image threads quickly and easily. If you no longer want to keep a particular thread in the list, you can delete it and its content:
+## Sorting and Saved Criteria
+You can sort results by newest first or oldest first. The application saves your last-used search criteria for each individual thread. When you load a thread, your previous filters and sorting preferences will be automatically applied. You can always revert to default settings by clicking the clear button.
 
-If you run into issues with a particular large thread, you can conveniently reindex it from scratch.
+## Managing Threads
+Conveniently switch between threads you've previously indexed without needing to reload the TFW2005.com website or navigate to specific threads. This allows for quick access to your favorite image threads. If you no longer need a thread in your list, you can delete it and its content. If you encounter issues with a particularly large thread, you can easily reindex it from scratch.
 
-The application links back to TFW2005.com for every item, like the forum, the thread, the post, the image, the user, etc.
+## Linking Back to TFW2005.com
+The application provides direct links back to TFW2005.com for every item, including the forum, thread, post, image, and member profile.
