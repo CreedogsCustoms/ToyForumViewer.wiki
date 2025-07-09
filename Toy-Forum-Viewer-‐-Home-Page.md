@@ -5,7 +5,7 @@ This browser extension streamlines your forum browsing experience by automatical
 ## How to Use the TFW2005 Image and Video Extension
 First, install the extension from the Chrome Web Store.
 
-*<a href="https://chromewebstore.google.com/detail/aifhcfeaelbjjanfnigagipgkpccaphl/preview?hl=en&authuser=0" target="_blank">TFW2005 Image Viewer - 2.0</a>
+* [TFW2005 Image Viewer - 2.0](https://chromewebstore.google.com/detail/aifhcfeaelbjjanfnigagipgkpccaphl/preview?hl=en&authuser=0)
 
 ## Searching and Viewing
 Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and return to the original browser to view other posts; the search will run in the background until complete.  The application also only loads 150 images at a time, so that your browser doesn't overload attempting to display every image it finds.  As you scroll to the bottom of the page, it will automatically load in the next 150 images.
