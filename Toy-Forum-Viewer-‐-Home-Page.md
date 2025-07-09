@@ -10,10 +10,18 @@ First, install the extension from the Chrome Web Store.
 * [TFW2005 Image Viewer - 2.0](https://chromewebstore.google.com/detail/aifhcfeaelbjjanfnigagipgkpccaphl/preview?hl=en&authuser=0)
 
 ## Searching and Viewing
-Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and return to the original browser to view other posts; the search will run in the background until complete.  The application also only loads 150 images at a time, so that your browser doesn't overload attempting to display every image it finds.  As you scroll to the bottom of the page, it will automatically load in the next 150 images.
+Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and return to the original browser to view other posts; the search will run in the background until complete.  
+
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/Indexing.png)
+
+The application also only loads 150 images at a time, so that your browser doesn't overload attempting to display every image it finds.  As you scroll to the bottom of the page, it will automatically load in the next 150 images.
+
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/autoloadmore.png)
 
 ## Controlling the Search
 You can pause the search at any time and resume it by clicking the resume button. If you close the browser tab, the search will automatically continue the next time you activate the extension for that specific thread.
+
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/PauseResume.png)
 
 ## Local Storage and Re-indexing
 The indexer now saves all results locally. This means you only need to run a large search (e.g., 500+ pages) once. You can then filter and search the results as often as you want without re-indexing. When you revisit a thread's images later, the background indexer will automatically scan for any new pages and also re-scan the first and last pages for updates or new images.
