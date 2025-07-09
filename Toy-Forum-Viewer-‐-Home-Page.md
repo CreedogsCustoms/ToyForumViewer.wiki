@@ -31,17 +31,25 @@ You have several ways to filter your results:
 
 * **By User**: Use a convenient dropdown list of all users who posted images. The number of images and videos they've posted is shown next to their name.
 
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/Userfilter.png)
+
 * **By Page Range**: Filter by the first 5 pages, last 5 pages.
 
 * **By Post Date**: Filter by specific post date ranges.
 
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/date%20filter.png)
+
 * **By Media Type**: Choose to display only images, only videos, or both. The extension displays all images within posts, including uploaded images, thumbnails, attachments, and external images. User avatars and signature images are ignored.
+
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/videofilter.png)
 
 ## Sorting and Saved Criteria
 The results can be sorted by **newest first** or **oldest first**. The application saves your last-used search criteria for each individual thread. When you load a thread, your previous filters and sorting preferences will be automatically applied. You can always revert to default settings by clicking the **clear button**.  By default, the system sorts results by oldest first. This prevents the screen from continuously loading new images while you're initially searching a thread. Once the indexing is complete, you can switch to newest first, and this setting will remain until you clear the search criteria.
 
 ## Managing Threads
 The application allows you to conveniently switch between threads you've previously indexed without needing to reload the TFW2005.com website or navigate to specific threads. This allows for quick access to your favorite image threads. If you no longer need a thread in your list, you can delete it and its content. If you encounter issues with a particularly large thread, you can easily reindex it from scratch.
+
+![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/switchthread.png)
 
 ## Linking Back to TFW2005.com
 The application provides direct links back to TFW2005.com for every item, including the forum, thread, post, image, and member profile.
