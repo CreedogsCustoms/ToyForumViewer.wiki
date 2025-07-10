@@ -13,6 +13,8 @@ First, install the extension into Chrome (Windows, Mac OS, Chrome OS), Edge (Win
 ## Searching and Viewing
 Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and return to the original browser to view other posts; the search will run in the background until complete.  
 
+I highly recommend searching one large thread at a time, to save tfw2005.com server resources, reduce the chance of being blocked by Cloudflare, and minimize corrupting the browser’s local storage.
+
 ![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/Indexing.png)
 
 The application also only loads 150 images at a time, so that your browser doesn't overload attempting to display every image it finds.  As you scroll to the bottom of the page, it will automatically load in the next 150 images.
