@@ -5,9 +5,10 @@ This browser extension streamlines your forum browsing experience by automatical
 ![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/big%20thread.png)
 
 ## How to Use the TFW2005 Image and Video Extension
-First, install the extension from the Chrome Web Store.
+First, install the extension into Chrome or Edge.
 
-* [TFW2005 Image Viewer - 2.0](https://chromewebstore.google.com/detail/aifhcfeaelbjjanfnigagipgkpccaphl/preview?hl=en&authuser=0)
+* [TFW2005 Image Viewer - 2.0 - Chrome Store](https://chromewebstore.google.com/detail/tfw2005-image-viewer-20/aifhcfeaelbjjanfnigagipgkpccaphl?authuser=0&hl=en)
+* [TFW2005 Image Viewer - 2.0 - Edge Store - Coming soon]
 
 ## Searching and Viewing
 Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and return to the original browser to view other posts; the search will run in the background until complete.  
