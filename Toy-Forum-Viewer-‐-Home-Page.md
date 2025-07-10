@@ -17,7 +17,7 @@ I highly recommend searching one large thread at a time, to save tfw2005.com ser
 
 ![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/Indexing.png)
 
-The application also only loads 150 images at a time, so that your browser doesn't overload attempting to display every image it finds.  As you scroll to the bottom of the page, it will automatically load in the next 150 images.
+When viewing images, the application only loads 150 images at a time, so that your browser doesn't overload attempting to display every image it found on one page. As you scroll to the bottom of the page, it will automatically load in the next 150 images.
 
 ![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/autoloadmore.png)
 
@@ -56,6 +56,29 @@ The application allows you to conveniently switch between threads you've previou
 
 ## Linking Back to TFW2005.com
 The application provides direct links back to TFW2005.com for every item, including the forum, thread, post, image, and member profile.
+
+## Version 2.0 Compatibility:
+
+**Personal Computers**
+* Chrome on Windows, Mac OS, and Chrome OS
+* Edge on Windows
+* Orion on Mac OS (*Chrome version of the extension)
+
+**Mobile Devices**
+* Orion on iOS and Android (*Chrome version of the extension)
+
+## Deprecated Versions:
+
+Firefox - Toy Forums Image Viewer Extension:
+[Toy Forums Image Viewer – Get this Extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/toy-forums-image-viewer/)
+
+Safari iOS - Toy Forums Image Viewer Extension:
+[‎Toy Forums Image Viewer](https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715)
+Not available at this time
+
+Safari MacOS - Toy Forums Image Viewer Extension:
+[‎Toy Forums Image Viewer](https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715)
+Not available at this time
 
 ## TODO List:
 * Format image count number (needs comma)
