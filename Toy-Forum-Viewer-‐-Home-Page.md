@@ -74,11 +74,11 @@ Firefox - Toy Forums Image Viewer Extension:
 
 Safari iOS - Toy Forums Image Viewer Extension:
 [‎Toy Forums Image Viewer](https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715)
-Not available at this time
+_Not available at this time_
 
 Safari MacOS - Toy Forums Image Viewer Extension:
 [‎Toy Forums Image Viewer](https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715)
-Not available at this time
+_Not available at this time_
 
 ## TODO List:
 * Format image count number (needs comma)
