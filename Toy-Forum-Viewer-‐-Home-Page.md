@@ -70,17 +70,14 @@ The application provides direct links back to TFW2005.com for every item, includ
 ## Deprecated Versions:
 
 **Firefox - Toy Forums Image Viewer Extension:**
-
-[Toy Forums Image Viewer – Get this Extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/toy-forums-image-viewer/)
+https://addons.mozilla.org/en-US/firefox/addon/toy-forums-image-viewer/
 
 **Safari iOS - Toy Forums Image Viewer Extension:**
-
-[‎Toy Forums Image Viewer](https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715)
+https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715
 _Not available at this time_
 
 **Safari MacOS - Toy Forums Image Viewer Extension:**
-
-[‎Toy Forums Image Viewer](https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715)
+https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715
 _Not available at this time_
 
 ## TODO List:
