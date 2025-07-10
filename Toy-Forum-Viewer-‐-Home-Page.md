@@ -55,6 +55,6 @@ The application allows you to conveniently switch between threads you've previou
 ## Linking Back to TFW2005.com
 The application provides direct links back to TFW2005.com for every item, including the forum, thread, post, image, and member profile.
 
-TODO List:
+## TODO List:
 * Format image count number (needs comma)
 * Allow User to collapse search criteria
