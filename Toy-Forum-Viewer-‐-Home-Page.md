@@ -5,7 +5,7 @@ This browser extension streamlines your forum browsing experience by automatical
 ![](https://raw.githubusercontent.com/CreedogsCustoms/ToyForumViewer/refs/heads/main/big%20thread.png)
 
 ## How to Use the TFW2005 Image and Video Extension
-First, install the extension into Chrome (Windows, Mac OS, Chrome OS), Edge (Windows), or Orion (iOS, Mac OS Android; *Chrome version of the extension):
+First, install the extension into Chrome (Windows, Mac OS, Chrome OS), Edge (Windows), Orion (iOS, Mac OS), or Yandex (Android):
 
 * [TFW2005 Image Viewer - 2.0 - Chrome Store](https://chromewebstore.google.com/detail/tfw2005-image-viewer-20/aifhcfeaelbjjanfnigagipgkpccaphl?authuser=0&hl=en)
 * [TFW2005 Image Viewer - 2.0 - Edge Store - Coming soon]
@@ -60,12 +60,14 @@ The application provides direct links back to TFW2005.com for every item, includ
 ## Version 2.0 Compatibility:
 
 **Personal Computers**
-* Chrome on Windows, Mac OS, and Chrome OS
-* Edge on Windows
-* Orion on Mac OS (*Chrome version of the extension)
+* Chrome: Windows, Mac OS, and Chrome OS
+* Edge: Windows
+* Opera: Windows
+* Orion: Mac OS
 
 **Mobile Devices**
-* Orion on iOS and Android (*Chrome version of the extension)
+* Orion: iOS
+* Yandex: Android
 
 ## Deprecated Versions:
 
