@@ -4,6 +4,6 @@
 
 ## Features
 
-* Allow User to collapse search criteria
-* Allow User to change image size in list (small/medium/large)
-* When pausing the index function, shrink index modal to take up less space
+* Allow user to collapse search criteria to save space
+* Allow user to change image size in list (small/medium/large)
+* When pausing the index function, shrink indexing popup to take up less space
