@@ -9,4 +9,5 @@
 * When pausing the index function, shrink indexing popup to take up less space
 
 ## Browsers
-* Revisit Firefox Support after manifest 3 support stabilizes 
+* Revisit Firefox support after manifest 3 support stabilizes 
+* Revisit Safari support 
