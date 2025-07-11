@@ -81,7 +81,3 @@ The application provides direct links back to TFW2005.com for every item, includ
 **Safari Mac OS - Toy Forums Image Viewer Extension:**
 * [Toy Forums Image Viewer](https://apps.apple.com/us/app/toy-forums-image-viewer/id1609012715)
 * _Not available at this time_
-
-## TODO List:
-* Format image count number (needs comma)
-* Allow User to collapse search criteria
