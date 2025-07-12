@@ -1,6 +1,7 @@
 ## Bugs
 
 * Format image count number (needs comma)
+* Include time in date sorting
 
 ## Features
 
