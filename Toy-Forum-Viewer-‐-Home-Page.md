@@ -8,7 +8,7 @@ This browser extension streamlines your forum browsing experience by automatical
 First, install the extension into Chrome (Windows, Mac OS, Chrome OS), Edge (Windows), Opera (Windows), Orion (iOS, Mac OS), or Yandex (Android):
 
 * [TFW2005 Image Viewer - 2.0 - Chrome Store](https://chromewebstore.google.com/detail/tfw2005-image-viewer-20/aifhcfeaelbjjanfnigagipgkpccaphl?authuser=0&hl=en)
-* [TFW2005 Image Viewer - 2.0 - Edge Store - Coming soon]
+* [TFW2005 Image Viewer - 2.0 - Edge Store - Coming soon](https://microsoftedge.microsoft.com/addons/detail/imnbfkpaopadfoliaecelmomaabpggdk)
 
 ## Searching and Viewing
 Once installed, visit any TFW2005.com forum thread and activate the extension. A new browser tab will open and begin searching the thread for images and videos. You can start viewing results immediately while the search is in progress. For large threads, you can leave the tab open and return to the original browser to view other posts; the search will run in the background until complete.  
