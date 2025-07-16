@@ -11,7 +11,7 @@
 * Allow user to collapse search criteria to save space
 * Allow user to change image size in list (small/medium/large)
 
-Future:
+# Future Versions:
 
 ## Bugs
 
