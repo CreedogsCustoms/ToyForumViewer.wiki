@@ -1,3 +1,5 @@
+# Version 3.1
+
 ## Bugs
 
 * Format image count number (needs comma) in search totals and user list.
@@ -8,6 +10,12 @@
 
 * Allow user to collapse search criteria to save space
 * Allow user to change image size in list (small/medium/large)
+
+Future:
+
+## Bugs
+
+## Features
 
 ## Browsers
 * Revisit Firefox after manifest 3 support stabilizes 
