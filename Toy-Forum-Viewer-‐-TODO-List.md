@@ -1,4 +1,20 @@
-# Version 3.1
+# Future Versions:
+
+## Bugs
+
+## Features
+
+## Browsers
+* Revisit Firefox after manifest 3 support stabilizes 
+* Revisit Safari 
+
+# Version 3.2 - In Review
+
+## Features
+
+* Persist state of collapsed search criteria
+
+# Version 3.1 - Released
 
 ## Bugs
 
@@ -11,12 +27,3 @@
 * Allow user to collapse search criteria to save space
 * Allow user to change image size in list (small/medium/large)
 
-# Future Versions:
-
-## Bugs
-
-## Features
-
-## Browsers
-* Revisit Firefox after manifest 3 support stabilizes 
-* Revisit Safari 
