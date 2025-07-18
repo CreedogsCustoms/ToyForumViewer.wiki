@@ -8,7 +8,7 @@
 * Revisit Firefox after manifest 3 support stabilizes 
 * Revisit Safari 
 
-# Version 3.2 - In Review
+# Version 3.2 - Released
 
 ## Features
 
